@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Data & Large Model Artifacts
+data/
+outputs/
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.csv
+*.jpg
+*.jpeg
+*.png
+!reports/assets/all_confusion_matrices.png
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
