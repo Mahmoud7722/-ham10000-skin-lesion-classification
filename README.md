@@ -87,8 +87,8 @@ ham10000-skin-lesion-classification/
 ### 1. Installation
 
 ```bash
-git clone https://github.com/mahmoudelkholy72/ham10000-skin-lesion-classification.git
-cd ham10000-skin-lesion-classification
+git clone https://github.com/Mahmoud7722/-ham10000-skin-lesion-classification.git
+cd ./-ham10000-skin-lesion-classification
 pip install -r requirements.txt
 ```
 
